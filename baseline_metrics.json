@@ -1,0 +1,11 @@
+{
+  "avg_confidence": 0.6530850043965566,
+  "std_confidence": 0.08025083287264437,
+  "min_confidence": 0.5653287370294029,
+  "max_confidence": 0.7699943470169484,
+  "avg_latency": 0.12108878294626867,
+  "std_latency": 0.08222293755305903,
+  "prediction_count": 6,
+  "last_updated": "2026-02-04T19:15:20.518144",
+  "model_type": "good"
+}
